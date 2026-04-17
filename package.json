@@ -1,0 +1,16 @@
+{
+  "name": "geofleet-api",
+  "version": "1.0.0",
+  "description": "GeoFleet production API — Node + Supabase Postgres, runs on Fly.io",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
